@@ -6,7 +6,7 @@ djangorestframework==3.14.0
 djangorestframework-simplejwt==5.3.1
 dnspython==2.5.0
 docxcompose==1.4.0
-docxtpl==0.16.8
+docform>=1.1.0
 mammoth==1.7.1
 weasyprint==61.2
 jedi==0.19.1
